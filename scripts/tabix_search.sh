@@ -71,7 +71,7 @@ indexcp=$(basename ${index})
 cp $index ./${indexcp}
 fi
 
-if [ -z "${infile}.tbi" ]; then
+if [ ! -e "${infile}.tbi" ]; then
 echo "# no tabix index found!"
 echo "${usage}"
 exit 1
